@@ -1,0 +1,149 @@
+.conteiner{
+    width: 100%;
+    display: flex;
+
+}
+
+.Manage-Animals{
+    padding-top: 40px;
+    padding-left: 45px;
+    font-weight: normal;
+    color: gray;
+}
+
+.Sort-by-the-most{
+    padding: 30px;
+    margin-left:-6px;
+    color: gray;
+}
+
+.Sort-by-the-most .switch{
+    position: absolute;
+    margin-left: 200px;
+    margin-top:-35px;
+}
+
+.horisontal-line{         
+  height: 0;  
+  border-top: 2px solid #9d9999; 
+  width: 100%;                 
+  display: block;
+  margin: 20px 0px 20px 0px;
+}
+
+.Count{
+    color: gray;
+    padding: 20px;
+    width: 200%;
+}
+
+.Count-button{
+    background-color: rgb(76, 76, 220);
+    color: white;
+    border-radius: 10px;
+    padding: 10px 50px;
+    margin-left: 70px;
+    cursor: pointer;
+}
+
+.Total-experienses{
+    color: gray;
+    padding: 30px;
+    display: flex;
+    align-items: row;
+    gap: 40px;
+    width: 100%;
+}
+
+.Total-experienses>p{
+    color: black;
+}
+
+.vertical-line{
+  position: absolute;
+  height: 130%;
+  top: 60px;                        
+  left: 300px;                   
+  bottom: 0;                     
+  width: 2px;                      
+  border-left: 2px solid #9d9999;
+}
+
+.first-page-right {
+  padding-left: 150px;
+}
+
+.cards{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 100px;
+    padding-top: 30px;
+}
+
+.card-cow,
+.card-hipopotam,
+.card-rhinoceros,
+.card-ferret,
+.card-skunk{
+    width: 250px;
+    height: 400px;
+    border: 1px solid grey;
+    background-color: rgb(222, 217, 217);
+    border-radius: 1px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card-cow img,
+.card-hipopotam img,
+.card-rhinoceros img,
+.card-ferret img,
+.card-skunk img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;                
+    display: block;
+}
+
+.Edit{
+  width: 70px;
+  height: 34px;
+  background-color: rgb(105, 105, 168);
+  color: white;
+  border-radius: 10px;
+  margin-right: 50px;
+  margin-left: 30px;
+  cursor: pointer;
+}
+
+.Remove{
+  width: 70px;
+  height: 34px;
+  background-color: rgb(210, 103, 103);
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.name{
+    display: flex;
+    justify-content: center;
+}
+
+.It{
+    width: 100%;
+    margin-bottom: 25px;
+    margin-top: 10px;
+    
+}
+
+.text {
+    flex: 1;                          
+    padding: 4px 10px 10px 10px;
+}
+
+.p{
+    margin-bottom: 15px;
+    color: rgb(0, 0, 0);
+}

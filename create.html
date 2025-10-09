@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Create animal</title>
+  <link rel="stylesheet" href="css/main.css"/>
+  <link rel="stylesheet" href="css/create.css"/>
+</head>
+<body class="create-page">
+  <main class="create-wrap">
+    <h1>Create animal</h1>
+
+    <form id="createForm" class="create-form">
+      <label>
+        <span>Title</span>
+        <input name="title" placeholder="Text..." required />
+      </label>
+
+      <label>
+        <span>Description</span>
+        <textarea name="description" rows="5" placeholder=""></textarea>
+      </label>
+
+      <label>
+        <span>Daily expense ($)</span>
+        <input name="expense" type="number" min="0" step="1" value="5" required />
+      </label>
+
+      <label>
+        <span>Animal Type</span>
+        <select name="type" required>
+          <option value="" selected disabled>Select Type</option>
+          <option value="Cow">Cow</option>
+          <option value="Hipopotam">Hipopotam</option>
+          <option value="Rhinoceros">Rhinoceros</option>
+          <option value="Skunk">Skunk</option>
+          <option value="Ferret">Ferret</option>
+        </select>
+      </label>
+
+      <button type="submit" class="btn-primary">Submit</button>
+      <a class="back" href="index.html">← Back</a>
+    </form>
+  </main>
+
+  <script src="js/create.js" defer></script>
+</body>
+</html>
