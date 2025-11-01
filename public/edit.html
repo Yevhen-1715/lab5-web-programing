@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Edit animal</title>
+  <link rel="stylesheet" href="css/main.css"/>
+  <link rel="stylesheet" href="css/create.css"/>
+</head>
+<body class="create-page">
+  <main class="create-wrap">
+    <h1>Edit animal</h1>
+
+    <form id="editForm" class="create-form">
+      <label>
+        <span>Title</span>
+        <input name="title" placeholder="Text..." required minlength="3" />
+      </label>
+
+      <label>
+        <span>Description</span>
+        <textarea name="description" rows="5" required minlength="5"></textarea>
+      </label>
+
+      <label>
+        <span>Daily expense ($)</span>
+        <input name="expense" type="number" min="1" step="1" required />
+      </label>
+
+      <label>
+        <span>Animal Type</span>
+        <select name="type" required>
+          <option value="" disabled>Select Type</option>
+          <option value="Cow">Cow</option>
+          <option value="Hipopotam">Hipopotam</option>
+          <option value="Rhinoceros">Rhinoceros</option>
+          <option value="Skunk">Skunk</option>
+          <option value="Ferret">Ferret</option>
+        </select>
+      </label>
+
+      <button type="submit" class="btn-primary">Save changes</button>
+      <a class="back" href="index.html">← Back</a>
+    </form>
+  </main>
+
+  <script src="js/edit.js" defer></script>
+  <script type="module" src="js/index-render.js"></script>
+
+</body>
+</html>

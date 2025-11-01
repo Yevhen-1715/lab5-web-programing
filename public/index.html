@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/first-page.css">
+    <link rel="stylesheet" href="css/main.css">
+    <script type="module" src="js/index-render.js"></script>
+    <script type="module" src="js/create.js"></script>
+    <script type="module" src="js/edit.js"></script>
+    <script type="module" src="js/main.js" defer></script>
+
+</head> 
+<body>
+    <header class="header">
+        <nav class="home">
+            <a id="navHome"href="#"> My Zoo</a>
+            <a id="navMyAnimals" href="#"> My Animals</a>
+            <a href="create.html"> Create Animals</a>
+            <a href="edit.html"> Edit Animals</a>
+        </nav> 
+        <div class="left-text">
+            <input type="text" placeholder="Type something...">
+            <button class="Search"><h3>Search</h3></button>
+            <button class="Clear"><h3>Clear</h3></button>
+        </div>   
+    </header>
+<section class="conteiner">    
+    <section class="first-page-left">
+        <div class="Manage-Animals">
+            <h3>Manage animals</h3>
+        </div>
+        <div class="Sort-by-the-most">
+            <h4 >Sort by the most<br> expensive animals</h4>
+            <label class="switch">
+            <input id="sortToggle" type="checkbox" />
+            <span class="slider"></span>
+  </label>
+        </div>
+        <div class="horisontal-line" aria-hidden="true"></div>
+        <div class="Count">
+            <h3>Count total daily expenses:</h3>
+        </div>
+            <button class="Count-button"><h3>Count</h3></button>
+        <div class="Total-experienses">
+            <h4>Total expenses:</h4>
+            <p><b id="totalSum">$0</b></p>
+        </div>
+        <div class="vertical-line" aria-hidden="true"></div>
+    </section>
+    <section class="first-page-right">
+        <div class="cards">
+            <div class="card-cow">
+                <img class="cow-img" src="images/cow.jpg" alt="корова">
+                <div class="cow-text">
+                    <h3 class="name">Cow</h3>
+                    <p class="It">It is a domesticated farm animal raised for milk, meat, and hides. Cows are herbivores and have been companions to humans for thousands of years.</p>
+                    <p>Price:1100</p>
+                    <div class="buttons">
+                        <button class="Edit">Edit</button>
+                        <button class="Remove">Remove</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card-hipopotam">
+                <img src="images/гіпопотам.jpg" alt="гіпопотам">
+                <div class="hipopotam-text">
+                    <h3 class="name">Hipopotam</h3>
+                    <p class="It">It is a large semi-aquatic mammal native to sub-Saharan Africa. Hippos spend most of their day in water to stay cool and can hold their breath for several minutes.</p>
+                    <p>Price:900</p>
+                    <div class="buttons">
+                        <button class="Edit">Edit</button>
+                        <button class="Remove">Remove</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card-rhinoceros">
+                <img src="images/rhinoceros.jpg" alt="носоріг">
+                <div class="rhinoceros-text">
+                    <h3 class="name">Rhinoceros</h3>
+                    <p class="It">It is a thick-skinned herbivore found in Africa and South Asia. Rhinos are known for their horns made of keratin and are among the largest land mammals.</p>
+                    <p>Price:2000</p>
+                    <div class="buttons">
+                        <button class="Edit">Edit</button>
+                        <button class="Remove">Remove</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card-ferret">
+                <img src="images/ferret.jpg" alt="ferret">
+                <div class="ferret-text">
+                    <h3 class="name">Skunk</h3>
+                    <p class="It">It is a small North American mammal famous for its black-and-white fur and its strong-smelling spray used as a defense against predators.</p>
+                    <p>Price:666</p>
+                    <div class="buttons">
+                        <button class="Edit">Edit</button>
+                        <button class="Remove">Remove</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card-skunk">
+                <img src="images/skunk.jpg" alt="skunk">
+                <div class="skunk-text">
+                    <h3 class="name">Ferret</h3>
+                    <p class="It">It is a slender, playful carnivorous mammal domesticated thousands of years ago to hunt rodents. Ferrets are curious, active, and often kept as pets today.</p>
+                    <p>Price:700</p>
+                    <div class="buttons">
+                        <button class="Edit">Edit</button>
+                        <button class="Remove">Remove</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</section>
+<script src="js/index-render.js" defer></script>
+<script type="module" src="js/index-render.js"></script>
+
+</body>
+</html>
